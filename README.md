@@ -1,0 +1,1 @@
+# Human-Activity-Recognition-using-oppurtunity-vannilla-ViT-timeseries-images
